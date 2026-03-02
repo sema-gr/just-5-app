@@ -1,0 +1,7 @@
+export const TICKER_ITEMS = [
+    'PREMIUM GAME ASSETS',
+    'UI KITS',
+    'CHARACTERS',
+    'ENVIRONMENTS',
+    'READY FOR UNITY',
+];

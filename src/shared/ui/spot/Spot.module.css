@@ -1,0 +1,38 @@
+.spotDiv {
+    position: relative;
+    width: 574px;
+    height: 571px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .spotDiv {
+        width: 300px;
+        height: 300px;
+    }
+    .spotSvg {
+        width: 314px;
+        height: 312px;
+    }
+    .spotText {
+        width: 133px;
+        height: 132px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+    .spotDiv {
+        width: 400px;
+        height: 400px;
+    }
+    .spotSvg {
+        width: 314px;
+        height: 312px;
+    }
+    .spotText {
+        width: 133px;
+        height: 132px;
+    }
+}

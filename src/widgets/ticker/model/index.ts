@@ -1,0 +1,1 @@
+export { TICKER_ITEMS } from './tickets';

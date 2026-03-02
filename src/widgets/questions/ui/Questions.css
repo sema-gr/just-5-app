@@ -1,0 +1,214 @@
+.questions-section {
+    position: relative;
+    width: 100%;
+    padding: 120px 0;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.questions-decor {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.questions-container {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    max-width: 1100px;
+    width: 100%;
+    background-color: #262626;
+    border-radius: 20px;
+    padding: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.questions-content {
+    max-width: 520px;
+    z-index: 2;
+}
+
+.questions-title {
+    font-family: 'Gardion', sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.questions-title span {
+    color: #c4ff00;
+}
+
+.questions-text {
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+.questions-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.questions-image {
+    width: 570px;
+    position: relative;
+    z-index: 2;
+}
+
+.phone {
+    position: absolute;
+    width: 225px;
+    height: 519px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.phone-1 {
+    left: 0;
+    top: -100px;
+    z-index: 1;
+}
+
+.phone-2 {
+    top: -10px;
+    left: 140px;
+    z-index: 2;
+}
+
+.phone-3 {
+    top: -150px;
+    left: 290px;
+    z-index: 1;
+}
+
+.questions-image img {
+    height: 420px;
+    object-fit: contain;
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+    .questions-container {
+        max-width: 600px;
+        height: 600px;
+        padding: 50px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .questions-content {
+        max-width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .questions-image {
+        width: 100%;
+        margin-top: 40px;
+    }
+
+    .questions-text {
+        width: 400px;
+    }
+
+    .phone-1 {
+        left: 50px;
+        top: -250px;
+        z-index: 1;
+    }
+
+    .phone-2 {
+        top: -200px;
+        left: 200px;
+        z-index: 2;
+    }
+
+    .phone-3 {
+        left: 340px;
+        top: -280px;
+        z-index: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .questions-section {
+        padding: 80px 20px;
+    }
+
+    .questions-container {
+        width: 317px;
+        height: 520px;
+        flex-direction: column;
+        padding: 40px 20px;
+        border-radius: 16px;
+    }
+
+    .questions-content {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: center;
+    }
+
+    .questions-title {
+        font-size: 28px;
+    }
+
+    .questions-text {
+        font-size: 16px;
+    }
+
+    .questions-buttons {
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .questions-buttons button {
+        width: 100%;
+    }
+
+    .questions-image {
+        width: 100%;
+        height: auto;
+        margin-top: 30px;
+    }
+
+    .phone {
+        position: absolute;
+        width: 94px;
+        height: 5236px;
+        object-fit: contain;
+        transition: transform 0.3s ease;
+    }
+
+    .phone-1 {
+        left: 20px;
+        top: -250px;
+        z-index: 1;
+    }
+
+    .phone-2 {
+        top: -200px;
+        left: 110px;
+        z-index: 2;
+    }
+
+    .phone-3 {
+        left: 200px;
+        top: -280px;
+        z-index: 1;
+    }
+}

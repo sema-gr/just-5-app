@@ -1,0 +1,44 @@
+.linesContainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.linePart {
+    position: absolute;
+}
+
+.lineTop {
+    top: 50px;
+    left: 40px;
+    z-index: 4;
+}
+
+.lineMiddle {
+    top: 200px;
+    left: 75px;
+    z-index: 2;
+}
+
+.lineBottom {
+    bottom: -420px;
+    right: -7px;
+    z-index: 4;
+}
+
+@media (max-width: 768px) {
+    .lineTop {
+        top: -65px;
+        left: -10px;
+    }
+
+    .lineMiddle {
+        top: 140px;
+        left: 50px;
+    }
+
+    .lineBottom {
+        top: 180px;
+        right: 82px;
+    }
+}

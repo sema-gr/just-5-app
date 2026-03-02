@@ -1,0 +1,46 @@
+.laptopDec2div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.laptopDec2 {
+    z-index: 10;
+    position: absolute;
+    top: 30px;
+    left: 203px;
+}
+
+.lineMiddle {
+    position: absolute;
+    width: 350px;
+    height: 173px;
+    left: 66%;
+    top: 154%;
+    transform: translate(-50%, -50%);
+}
+
+.lineBottom {
+    z-index: 0;
+    position: absolute;
+    top: 426.2px;
+    left: 74.7%;
+    transform: translate(-50%, -50%);
+}
+
+@media (max-width: 768px) {
+    .laptopDec2 {
+        left: 22%;
+        top: -40px;
+    }
+
+    .lineMiddle {
+        left: 70%;
+        top: 140%;
+    }
+
+    .lineBottom {
+        left: 67.6%;
+        top: 326px;
+    }
+}

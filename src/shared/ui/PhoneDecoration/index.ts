@@ -1,0 +1,1 @@
+export { PhoneDecoration } from './PhoneDecoration';

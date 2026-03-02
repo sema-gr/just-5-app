@@ -1,0 +1,1 @@
+export { LaptopDecoration1 } from './LaptopDecoration1';

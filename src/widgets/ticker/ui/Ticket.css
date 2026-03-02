@@ -1,0 +1,42 @@
+
+.ticker {
+    width: 100%;
+    overflow: hidden;
+    background: #262626;
+    padding: 16px 0;
+    transform: rotate(2deg);
+}
+
+.ticker__track {
+    display: inline-flex;
+    align-items: center;
+    gap: 24px;
+    white-space: nowrap;
+
+    animation: tickerMove 25s linear infinite;
+}
+
+.ticker__track span {
+    font-family: "Gardion", serif;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #ffffff;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    background: #9dff00;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+@keyframes tickerMove {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}

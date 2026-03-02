@@ -1,0 +1,267 @@
+.hero {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1300px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.content {
+    flex: 0 1 640px;
+    text-align: left;
+    padding-left: 0;
+}
+
+.title {
+    font-family: 'Gardion', sans-serif;
+    font-size: 64px;
+    font-weight: 400;
+}
+
+.title span span {
+    color: #c6ff00;
+}
+
+.description {
+    margin-top: 24px;
+    font-size: 20px;
+    opacity: 0.8;
+}
+
+.actions {
+    margin-top: 40px;
+    display: flex;
+    gap: 16px;
+}
+
+.visual {
+    position: relative;
+    width: 663px;
+    height: 607px;
+    flex-shrink: 0;
+}
+
+.phoneOne {
+    position: absolute;
+    width: 305px;
+    left: 50%;
+    top: 50%;
+
+    --tx: -80%;
+    --ty: -80%;
+    transform: translate(var(--tx), var(--ty));
+
+    z-index: 1;
+    animation: float 3s ease-in-out infinite;
+}
+
+.phoneTwo {
+    position: absolute;
+    width: 305px;
+    left: 50%;
+    top: 50%;
+
+    --tx: 18%;
+    --ty: -58%;
+    transform: translate(var(--tx), var(--ty));
+
+    z-index: 2;
+    animation: float 3s ease-in-out infinite;
+}
+
+.phoneThree {
+    position: absolute;
+    width: 252px;
+    height: 424px;
+    left: 80%;
+    top: 60%;
+
+    --tx: -100%;
+    --ty: -80%;
+    transform: translate(var(--tx), var(--ty));
+
+    z-index: 2;
+    animation: float 3s ease-in-out infinite;
+}
+
+.laptopOne {
+    position: absolute;
+    width: 511px;
+    height: 466px;
+    left: 77%;
+    top: 60%;
+
+    --tx: -80%;
+    --ty: -80%;
+    transform: translate(var(--tx), var(--ty));
+
+    z-index: 1;
+    animation: float 3s ease-in-out infinite;
+}
+
+.laptopTwo {
+    position: absolute;
+    width: 409px;
+    height: 501px;
+    left: 77.5%;
+    top: 70%;
+
+    --tx: -80%;
+    --ty: -80%;
+    transform: translate(var(--tx), var(--ty));
+
+    z-index: 1;
+    animation: float 3s ease-in-out infinite;
+}
+
+.laptopThree {
+    position: absolute;
+    width: 465px;
+    height: 385px;
+    left: 85%;
+    top: 50%;
+
+    --tx: -80%;
+    --ty: -80%;
+    transform: translate(var(--tx), var(--ty));
+
+    z-index: 1;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translate(var(--tx), var(--ty)) translateY(0);
+    }
+    50% {
+        transform: translate(var(--tx), var(--ty)) translateY(-15px);
+    }
+    100% {
+        transform: translate(var(--tx), var(--ty)) translateY(0);
+    }
+}
+
+.minZ {
+    z-index: 1;
+}
+
+.foggy {
+    position: absolute;
+    width: 700px;
+    height: 30%;
+
+    top: 80%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+
+    background: radial-gradient(
+        ellipse at center,
+        rgba(255, 255, 255, 0.4) 0%,
+        rgba(255, 255, 255, 0) 65%
+    );
+    z-index: 1;
+    filter: blur(15px);
+    pointer-events: none;
+}
+
+@media (max-width: 1024px) {
+    .container {
+        max-width: 100px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 60px;
+    }
+
+    .content {
+        flex: 1 1 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .title {
+        font-size: 48px;
+    }
+
+    .visual {
+        transform: scale(0.8);
+        margin-top: -50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .title {
+        text-align: start;
+        font-size: 38px;
+    }
+    .line1,
+    .line2,
+    .line3,
+    .line4 {
+        display: block;
+    }
+
+    .description {
+        font-size: 18px;
+        text-align: start;
+    }
+    .d1,
+    .d2,
+    .d3 {
+        display: block;
+    }
+
+    .visual {
+        transform: scale(0.55);
+        height: 400px;
+        margin-top: -50px;
+    }
+
+    .actions {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .phoneOne {
+        left: 44%;
+    }
+
+    .phoneTwo {
+        left: 36%;
+    }
+
+    .phoneThree {
+        left: 70%;
+    }
+
+    .laptopOne {
+        top: 70%;
+        left: 70%;
+    }
+
+    .laptopTwo {
+        top: 80%;
+        left: 70%;
+    }
+
+    .laptopThree {
+        top: 60%;
+        left: 70%;
+    }
+
+    .foggy {
+        width: 100%;
+        top: 90%;
+        left: 50%;
+    }
+}

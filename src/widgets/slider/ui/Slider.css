@@ -1,0 +1,123 @@
+.slider-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 80px 0;
+    width: 100%;
+}
+
+.slider-header {
+    width: 100%;
+    max-width: 1300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 40px;
+    box-sizing: border-box;
+}
+
+.slider-title {
+    font-family: 'Gardion';
+    font-size: 40px;
+    font-weight: 700;
+    text-align: start;
+}
+
+.slider-title span {
+    color: #c4ff00;
+}
+
+.slider-subtitle {
+    font-size: 20px;
+    color: #aaa;
+    width: 420px;
+    text-align: start;
+}
+
+.slider-wrapper {
+    width: 100%;
+    position: relative;
+}
+
+.slider-window {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow: hidden;
+    perspective: 1000px;
+}
+
+.slider-track {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 60px 0;
+    will-change: transform;
+}
+
+.slide {
+    flex-shrink: 0;
+    width: 360px;
+    display: flex;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.slide.active {
+    pointer-events: auto;
+}
+
+.buttons-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav-btn {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: 1px solid #c4ff00;
+    border-radius: 5px;
+    color: #c4ff00;
+    font-size: 48px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.prev {
+    transform: rotate(90deg);
+}
+
+.nav-btn:hover {
+    opacity: 0.5;
+}
+
+.nav-btn:focus {
+    outline: none;
+}
+
+@media (max-width: 768px) {
+    .slider-header {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .slider-subtitle {
+        width: auto;
+    }
+
+    .slider-title {
+        width: 252px;
+    }
+}

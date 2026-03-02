@@ -1,0 +1,15 @@
+.main-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    overflow-x: hidden;
+}
+
+@media (max-width: 1024px) {
+    .main-container {
+        gap: 0px;
+    }
+}

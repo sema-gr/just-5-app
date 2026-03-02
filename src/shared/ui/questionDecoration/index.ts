@@ -1,0 +1,1 @@
+export { QuestionDecoration } from './QuestionDecoration';

@@ -1,0 +1,59 @@
+.wrapper {
+    position: absolute;
+    inset: 0;
+}
+
+.questionsDiv1 {
+    position: absolute;
+    top: 40%;
+    left: 5.3%;
+    z-index: 5;
+}
+
+.questionsDiv2 {
+    position: absolute;
+    top: 12%;
+    left: 30%;
+    z-index: 1;
+}
+
+.questionsDiv3 {
+    position: absolute;
+    top: 32%;
+    left: 85.3%;
+    z-index: 5;
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+    .questionsDiv1 {
+        position: absolute;
+        top: 60%;
+        left: 3%;
+        z-index: 5;
+    }
+
+    .questionsDiv2 {
+        top: 9%;
+        left: 30%;
+    }
+
+    .questionsDiv3 {
+        position: absolute;
+        top: 47%;
+        left: 80.5%;
+    }
+}
+
+@media (max-width: 768px) {
+    .questionsDiv1 {
+        display: none;
+    }
+
+    .questionsDiv2 {
+        display: none;
+    }
+
+    .questionsDiv3 {
+        display: none;
+    }
+}
